@@ -1,2 +1,2 @@
-# simple-ops
-math
+# area-calculator
+Circle area
